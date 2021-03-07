@@ -3,9 +3,8 @@ Welcome to the DebianDC wiki!
 # What is DebianDC?
 DebianDC is a work that provides the opportunity to manage the Samba Active Directory environment<br>
 with the Debian server with GUI interfaces.<br>
-**Tools / Packages Used:**<br>
-Samba, zenity, lxde-core Desktop and Debian<br>
-<br>
+**Tools / Packages Used:** Samba, zenity, lxde-core Desktop and Debian<br>
+
 # DebianDC Usage Options
 ### If you have a Debian machine installed;
 You can download the debiandc-installation.sh file to the machine and install it.<br>
