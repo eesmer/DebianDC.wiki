@@ -3,7 +3,7 @@ Welcome to the DebianDC wiki!
 # What is DebianDC?
 DebianDC is a work that provides the opportunity to manage the Samba Active Directory environment<br>
 with the Debian server with GUI interfaces.<br>
-### Tools / Packages Used:<br>
+**Tools / Packages Used:**<br>
 Samba, zenity, lxde-core Desktop and Debian<br>
 <br>
 # DebianDC Usage Options
@@ -14,7 +14,7 @@ In this use;<br>
 - If there is no desktop environment, lxde-core installs a Desktop environment.
 - Adds the program named "administrator" to the DebianDC directory on the desktop. 
 <br>
-#### If you are going to make a new installation;
+### If you are going to make a new installation;
 - debiandc-buster.iso Download (in preparation)
 - You can install by inserting the debiandc-buster.iso file to the machine. 
 In this use;<br>
